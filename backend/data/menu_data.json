@@ -1,0 +1,112 @@
+{
+  "豆浆油条": {
+    "category": "breakfast",
+    "price": 8.0,
+    "image": "https://picsum.photos/id/106/300/200"
+  },
+  "小笼包": {
+    "category": "breakfast",
+    "price": 12.0,
+    "image": "https://picsum.photos/id/107/300/200"
+  },
+  "鸡蛋灌饼": {
+    "category": "breakfast",
+    "price": 10.0,
+    "image": "https://picsum.photos/id/108/300/200"
+  },
+  "提拉米苏": {
+    "category": "dessert",
+    "price": 28.0,
+    "image": "https://picsum.photos/id/115/300/200"
+  },
+  "芒果布丁": {
+    "category": "dessert",
+    "price": 18.0,
+    "image": "https://picsum.photos/id/116/300/200"
+  },
+  "巧克力蛋糕": {
+    "category": "dessert",
+    "price": 25.0,
+    "image": "https://picsum.photos/id/117/300/200"
+  },
+  "清蒸鱼": {
+    "category": "dinner",
+    "price": 58.0,
+    "image": "https://picsum.photos/id/112/300/200"
+  },
+  "蒜蓉粉丝蒸扇贝": {
+    "category": "dinner",
+    "price": 68.0,
+    "image": "https://picsum.photos/id/113/300/200"
+  },
+  "上汤娃娃菜": {
+    "category": "dinner",
+    "price": 22.0,
+    "image": "https://picsum.photos/id/114/300/200"
+  },
+  "可乐": {
+    "category": "drink",
+    "price": 5.0,
+    "image": "https://picsum.photos/id/118/300/200"
+  },
+  "雪碧": {
+    "category": "drink",
+    "price": 5.0,
+    "image": "https://picsum.photos/id/119/300/200"
+  },
+  "橙汁": {
+    "category": "drink",
+    "price": 8.0,
+    "image": "https://picsum.photos/id/120/300/200"
+  },
+  "麻辣香锅": {
+    "category": "hot",
+    "price": 42.0,
+    "image": "https://picsum.photos/id/103/300/200"
+  },
+  "水煮鱼": {
+    "category": "hot",
+    "price": 48.0,
+    "image": "https://picsum.photos/id/104/300/200"
+  },
+  "毛血旺": {
+    "category": "hot",
+    "price": 45.0,
+    "image": "https://picsum.photos/id/105/300/200"
+  },
+  "鱼香肉丝盖饭": {
+    "category": "lunch",
+    "price": 18.0,
+    "image": "https://picsum.photos/id/109/300/200"
+  },
+  "回锅肉盖饭": {
+    "category": "lunch",
+    "price": 20.0,
+    "image": "https://picsum.photos/id/110/300/200"
+  },
+  "青椒肉丝盖饭": {
+    "category": "lunch",
+    "price": 16.0,
+    "image": "https://picsum.photos/id/111/300/200"
+  },
+  "红烧肉": {
+    "category": "recommend",
+    "price": 38.0,
+    "image": "https://picsum.photos/id/100/300/200"
+  },
+  "宫保鸡丁": {
+    "category": "recommend",
+    "price": 28.0,
+    "image": "https://picsum.photos/id/101/300/200"
+  },
+  "糖醋排骨": {
+    "category": "recommend",
+    "price": 35.0,
+    "image": "https://picsum.photos/id/102/300/200"
+  },
+  "美式": {
+    "category": "饮品甜点",
+    "price": 10.0,
+    "image": ""
+  }
+}
